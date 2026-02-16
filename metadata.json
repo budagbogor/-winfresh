@@ -1,0 +1,5 @@
+{
+  "name": "WinFresh Optimizer Generator",
+  "description": "A tool to generate, view, and download a safe Windows Optimization PowerShell script.",
+  "requestFramePermissions": []
+}
